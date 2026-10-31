@@ -108,6 +108,367 @@
 | 远瞳 | **《异常生物见闻录》**、**《黎明之剑》**、**《深海余烬》**（奇幻/科幻交叉；起点标签为“未来世界”） |
 | 辰东 | **《不死不灭》**（起点分类为“武侠幻想”，放在此处作为相邻题材作品，不计入严格西幻） |
 
+## 按作者汇总的小说列表
+
+以下为本次补充的跨题材作品合并索引：**51 位作者、180 部作品**。每位作者独立一框，同名书去重。覆盖玄幻、仙侠、都市异能、奇幻及部分科幻作品。**这不是已核验的作者全集或完整白金名录**；书目由既有分类表及后续补充名单汇总，作者身份、作品归属、完结状态仍需逐项复核。这里不沿用上方分类表的完结标记，以免将历史状态误当作最新状态。
+
+<details open>
+<summary><strong>辰东</strong>（7 部）</summary>
+
+《神墓》、《长生界》、《完美世界》、《圣墟》、《遮天》、《不死不灭》、《深空彼岸》
+
+</details>
+
+<details open>
+<summary><strong>猫腻</strong>（4 部）</summary>
+
+《将夜》、《择天记》、《大道朝天》、《朱雀记》
+
+</details>
+
+<details open>
+<summary><strong>天蚕土豆</strong>（6 部）</summary>
+
+《斗破苍穹》、《武动乾坤》、《大主宰》、《元尊》、《万相之王》、《魔兽剑圣异界纵横》
+
+</details>
+
+<details open>
+<summary><strong>蚕茧里的牛</strong>（1 部）</summary>
+
+《武极天下》
+
+</details>
+
+<details open>
+<summary><strong>风凌天下</strong>（8 部）</summary>
+
+《异世邪君》、《傲世九重天》、《凌天传说》、《天域苍穹》、《我是至尊》、《御道倾天》、《碧落天刀》、《长夜君主》
+
+</details>
+
+<details open>
+<summary><strong>宅猪</strong>（10 部）</summary>
+
+《牧神记》、《人道至尊》、《野蛮王座》、《独步天下》、《临渊行》、《大道之上》、《择日飞升》、《重生西游》、《水浒仙途》、《帝尊》
+
+</details>
+
+<details open>
+<summary><strong>净无痕</strong>（4 部）</summary>
+
+《绝世武神》、《太古神王》、《伏天氏》、《剑气朝天》
+
+</details>
+
+<details open>
+<summary><strong>横扫天涯</strong>（2 部）</summary>
+
+《天道图书馆》、《无尽丹田》
+
+</details>
+
+<details open>
+<summary><strong>犁天</strong>（1 部）</summary>
+
+《气冲星河》
+
+</details>
+
+<details open>
+<summary><strong>小刀锋利</strong>（8 部）</summary>
+
+《弑天刃》、《无疆》、《傲剑凌云》、《唯我独尊》、《战神变》、《傲剑天穹》、《重生之商途》、《超级猎人》
+
+</details>
+
+<details open>
+<summary><strong>高楼大厦</strong>（1 部）</summary>
+
+《叱咤风云》
+
+</details>
+
+<details open>
+<summary><strong>写字板</strong>（2 部）</summary>
+
+《张三丰异界游》、《比蒙传奇》
+
+</details>
+
+<details open>
+<summary><strong>飞天鱼</strong>（1 部）</summary>
+
+《万古神帝》
+
+</details>
+
+<details open>
+<summary><strong>老鹰吃小鸡</strong>（3 部）</summary>
+
+《星门》、《全球高武》、《万族之劫》
+
+</details>
+
+<details open>
+<summary><strong>会说话的肘子</strong>（5 部）</summary>
+
+《青山》、《大王饶命》、《第一序列》、《夜的命名术》、《我是大玩家》
+
+</details>
+
+<details open>
+<summary><strong>滚开</strong>（7 部）</summary>
+
+《十方武圣》、《极道天魔》、《永恒剑主》、《召唤梦魇》、《我的属性修行人生》、《巫师世界》、《神秘之旅》
+
+</details>
+
+<details open>
+<summary><strong>陈词懒调</strong>（1 部）</summary>
+
+《原始战记》
+
+</details>
+
+<details open>
+<summary><strong>狐尾的笔</strong>（1 部）</summary>
+
+《道诡异仙》
+
+</details>
+
+<details open>
+<summary><strong>轻泉流响</strong>（3 部）</summary>
+
+《不科学御兽》、《精灵掌门人》、《御兽之王》
+
+</details>
+
+<details open>
+<summary><strong>阎ZK</strong>（5 部）</summary>
+
+《我在幕后调教大佬》、《太平令》、《真君驾到》、《我为长生仙》、《镇妖博物馆》
+
+</details>
+
+<details open>
+<summary><strong>熊狼狗</strong>（6 部）</summary>
+
+《明日之劫》、《旧日之箓》、《魔神乐园》、《难道我是神》、《没钱修什么仙？》、《我说了我会时光倒流》
+
+</details>
+
+<details open>
+<summary><strong>唐家三少</strong>（13 部）</summary>
+
+《斗罗大陆》、《狂神》、《斗罗大陆II绝世唐门》、《斗罗大陆III龙王传说》、《斗罗大陆IV终极斗罗》、《斗罗大陆V重生唐三》、《神印王座》、《冰火魔厨》、《酒神》、《光之子》、《善良的死神》、《琴帝》、《天珠变》
+
+</details>
+
+<details open>
+<summary><strong>黯然销魂</strong>（1 部）</summary>
+
+《诸天十道》
+
+</details>
+
+<details open>
+<summary><strong>任怨</strong>（3 部）</summary>
+
+《元龙》、《斩仙》、《天下无双》
+
+</details>
+
+<details open>
+<summary><strong>傲无常</strong>（2 部）</summary>
+
+《保护我方族长》、《神级文明》
+
+</details>
+
+<details open>
+<summary><strong>梦入神机</strong>（3 部）</summary>
+
+《永生》、《佛本是道》、《阳神》
+
+</details>
+
+<details open>
+<summary><strong>方想</strong>（1 部）</summary>
+
+《五行天》
+
+</details>
+
+<details open>
+<summary><strong>我吃西红柿</strong>（11 部）</summary>
+
+《雪鹰领主》、《沧元图》、《九鼎记》、《星辰变》、《莽荒纪》、《寸芒》、《星峰传说》、《飞剑问道》、《盘龙》、《吞噬星空》、《宇宙职业选手》
+
+</details>
+
+<details open>
+<summary><strong>油爆香菇</strong>（1 部）</summary>
+
+《退下，让朕来》
+
+</details>
+
+<details open>
+<summary><strong>爱潜水的乌贼</strong>（6 部）</summary>
+
+《一世之尊》、《灭运图录》、《奥术神座》、《诡秘之主》、《宿命之环》、《武道宗师》
+
+</details>
+
+<details open>
+<summary><strong>忘语</strong>（7 部）</summary>
+
+《凡人修仙传》、《魔天记》、《玄界之门》、《大梦主》、《凡人修仙之仙界篇》、《仙者》、《星路仙踪》
+
+</details>
+
+<details open>
+<summary><strong>耳根</strong>（7 部）</summary>
+
+《仙逆》、《求魔》、《我欲封天》、《一念永恒》、《三寸人间》、《光阴之外》、《天逆》
+
+</details>
+
+<details open>
+<summary><strong>血红</strong>（1 部）</summary>
+
+《三界血歌》
+
+</details>
+
+<details open>
+<summary><strong>鹅是老五</strong>（3 部）</summary>
+
+《最强弃少》、《不朽凡人》、《天下第九》
+
+</details>
+
+<details open>
+<summary><strong>跃千愁</strong>（4 部）</summary>
+
+《修真界败类》、《飞天》、《道君》、《前任无双》
+
+</details>
+
+<details open>
+<summary><strong>卖报小郎君</strong>（3 部）</summary>
+
+《大奉打更人》、《灵境行者》、《妙笔计划：光明行》
+
+</details>
+
+<details open>
+<summary><strong>言归正传</strong>（1 部）</summary>
+
+《我师兄实在太稳健了》
+
+</details>
+
+<details open>
+<summary><strong>季越人</strong>（1 部）</summary>
+
+《玄鉴仙族》
+
+</details>
+
+<details open>
+<summary><strong>最白的乌鸦</strong>（2 部）</summary>
+
+《谁让他修仙的！》、《大乘期才有逆袭系统》
+
+</details>
+
+<details open>
+<summary><strong>云芨</strong>（2 部）</summary>
+
+《一仙难求》、《天命为凰》
+
+</details>
+
+<details open>
+<summary><strong>流浪的蛤蟆</strong>（3 部）</summary>
+
+《仙葫》、《一剑斩破九重天》、《武谪仙》
+
+</details>
+
+<details open>
+<summary><strong>跳舞</strong>（6 部）</summary>
+
+《恶魔法则》、《猎国》、《天骄无双》、《天王》、《天启之门》、《稳住别浪》
+
+</details>
+
+<details open>
+<summary><strong>静官</strong>（1 部）</summary>
+
+《兽血沸腾》
+
+</details>
+
+<details open>
+<summary><strong>远瞳</strong>（4 部）</summary>
+
+《异常生物见闻录》、《黎明之剑》、《深海余烬》、《希灵帝国》
+
+</details>
+
+<details open>
+<summary><strong>睡觉会变白</strong>（1 部）</summary>
+
+《顾道长生》
+
+</details>
+
+<details open>
+<summary><strong>众生</strong>（1 部）</summary>
+
+《龙域》
+
+</details>
+
+<details open>
+<summary><strong>打眼</strong>（2 部）</summary>
+
+《天才相师》、《黄金瞳》
+
+</details>
+
+<details open>
+<summary><strong>鱼人二代</strong>（1 部）</summary>
+
+《校花的贴身高手》
+
+</details>
+
+<details open>
+<summary><strong>纯洁滴小龙</strong>（1 部）</summary>
+
+《明克街13号》
+
+</details>
+
+<details open>
+<summary><strong>黑山老鬼</strong>（1 部）</summary>
+
+《从红月开始》
+
+</details>
+
+<details open>
+<summary><strong>我会修空调</strong>（1 部）</summary>
+
+《我有一座冒险屋》
+
+</details>
+
 ## 复核说明
 
 - 先列作者，再列小说分类；分类次序按要求，奇幻放在最后。

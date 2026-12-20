@@ -6,6 +6,8 @@
 
 补充的黑暗流专题书单单独维护在 [dark-fiction.md](dark-fiction.md)。
 
+白金作家证道小说梳理单独维护在 [platinum-breakthroughs.md](platinum-breakthroughs.md)。
+
 ## 作者名单
 
 共 51 位（按本次筛选涉及的作者列出）：
